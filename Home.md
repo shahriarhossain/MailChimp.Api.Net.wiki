@@ -11,6 +11,8 @@ Open the app.config and change the value of **MailChimpApiKey** with your api ke
 To retrieve the reports of your mailchimp account,
 Create an object of MailChimpReports class.
 
+static void Main(string[] args)
+{
     MailChimpReports reports = new MailChimpReports();
     var x = reports.GetOverviewAsync().Result;
     var x2 = reports.GetOverviewByCampaignAsync("--Your_CampaignId--").Result;
@@ -29,5 +31,6 @@ Create an object of MailChimpReports class.
    var x15 = reports.GetReportForChildCampaignAsync("--Your_CampaignId--").Result;
    var x16 = reports.GetUnsubscriberListAsync("--Your_CampaignId--").Result;
    var x17 =GetUnsubscriberInfoAsync("--Your_CampaignId--", string subscriber_hash)
+}
 
-    Note: subscriber_hash : The MD5 hash of the lowercase version of the list member’s email address
+Note: subscriber_hash : The MD5 hash of the lowercase version of the list member’s email address
