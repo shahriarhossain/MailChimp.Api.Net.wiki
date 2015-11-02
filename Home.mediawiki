@@ -8,9 +8,11 @@ Open the app.config and change the value of **MailChimpApiKey** with your api ke
     <add key="MailChimpApiKey" value="--Your_MailChimp_APIKey--" />
 
 Step 2:
-
 To retrieve the reports of your mailchimp account,
-Create an object of MailChimpReports class.
+Add the following namespace
+    using MailChimp.Api.Net.Services.Reports; 
+
+Then create an object of MailChimpReports class.
 
     MailChimpReports reports = new MailChimpReports();
     var x = reports.GetOverviewAsync().Result;
