@@ -4,7 +4,7 @@ Using is very straight forward.
 
 Step 1:
 
-Open the app.config and change the value of **MailChimpApiKey** with your api key.
+Open the config file and add the following line.
     <add key="MailChimpApiKey" value="--Your_MailChimp_APIKey--" />
 
 Step 2:
@@ -35,3 +35,5 @@ Then create an object of MailChimpReports class.
 
 
 Note: subscriber_hash : The MD5 hash of the lowercase version of the list member’s email address
+
+IF YOU ARE FACING ANY ISSUE PLEASE MAIL ME shahriar_cse@live.com
