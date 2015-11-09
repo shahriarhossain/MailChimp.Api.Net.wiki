@@ -36,4 +36,6 @@ Then create an object of MailChimpReports class.
 
 Note: subscriber_hash : The MD5 hash of the lowercase version of the list member’s email address
 
-IF YOU ARE FACING ANY ISSUE PLEASE MAIL ME shahriar_cse@live.com
+Be sure to star and create an Issue if you have any suggestion :) 
+
+
