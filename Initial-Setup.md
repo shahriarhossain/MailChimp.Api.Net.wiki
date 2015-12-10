@@ -2,7 +2,7 @@
 
 Step 1:
 It's dead simple. Fire up an console application and open the Package manager console and type:
-Install-Package MailChimp.Api.Net
+> ### Install-Package MailChimp.Api.Net
 
 Step 2:
 Open the config file and add the following line.
