@@ -5,7 +5,7 @@ MailChimpCampaigns campaign = new MailChimpCampaigns();
 
             Recipients recipients = new Recipients()
             {
-                list_id = "0a84a63afc"
+                list_id = "0a84a63afc"  //Put your list id
             };
 
             Settings campaignSettings = new Settings()
@@ -14,7 +14,7 @@ MailChimpCampaigns campaign = new MailChimpCampaigns();
                 title = "We are Ready !!!!",
                 from_name = "Shahriar Hossain",
                 reply_to = "shossain@desme.com",
-                template_id = 18073,
+                template_id = 18073,  //Put your template id that you want to use
                 authenticate = true,
                 auto_footer = false
             };
@@ -31,7 +31,7 @@ MailChimpCampaigns campaign = new MailChimpCampaigns();
             {
                 ContentTemplate template = new ContentTemplate()
                 {
-                    id = "18073"
+                    id = "18073"  //Put your template id that you want to use
                 };
 
                 ContentSetting cSetting = new ContentSetting();
@@ -47,6 +47,6 @@ MailChimpCampaigns campaign = new MailChimpCampaigns();
             }
             else
             {
-                String.Format("Best of Luck :p !");
+                String.Format("Best of Luck! I can't handle :p");
             }
 ```
