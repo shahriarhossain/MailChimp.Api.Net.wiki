@@ -12,6 +12,3 @@ Open the config file and add the following line.
  <add key="MailChimpApiKey" value="--Your_MailChimp_APIKey--" />
 ```
 Thats it! You are good to go. :+1: 
-
-Be sure to star and create an Issue if you have any suggestion :) 
-
