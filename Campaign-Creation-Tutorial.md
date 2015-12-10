@@ -1,7 +1,7 @@
 ### Following code demonstrate how you can Create a campaign with existing template and send mail to its subscriber
 
-
- 'MailChimpCampaigns campaign = new MailChimpCampaigns();
+```c#
+MailChimpCampaigns campaign = new MailChimpCampaigns();
 
             Recipients recipients = new Recipients()
             {
@@ -48,4 +48,5 @@
             else
             {
                 String.Format("Best of Luck :p !");
-            }'
+            }
+```
