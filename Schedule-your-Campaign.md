@@ -3,7 +3,7 @@ Scheduling is a feature which does not ship officially with mailchimp api v3.0 ,
 To set schedule for your campaign you have to pass the date in UTC format. 
 
 Here is the code sample :
-=========================
+-----
 ```c#
 MailChimpCampaigns campaign = new MailChimpCampaigns();
              
