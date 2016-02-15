@@ -1,7 +1,6 @@
 ### Following code demonstrate how you can run batch process to add multiple people with one request
 
-'''C#
-
+```c#
   RootBatch batchObj = new RootBatch();
             MCMember member = new MCMember();
             for (int i = 100; i < 350; i++)
