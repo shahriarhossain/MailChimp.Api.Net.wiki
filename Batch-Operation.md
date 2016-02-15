@@ -1,4 +1,4 @@
-### Following code demonstrate how you can run batch process to add multiple people with one request
+### Following code demonstrate how to run batch process to add multiple people with one single request
 
 ```c#
   RootBatch batchObj = new RootBatch();
