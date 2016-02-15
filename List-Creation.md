@@ -22,5 +22,5 @@
                 subject = "This is a subject"
             };
 
-            var res = myList.CreateListAsync("my list", contact, "You gave me permission ", campaignDefaultSettings).Result;
+            var result = myList.CreateListAsync("my list", contact, "You gave me permission ", campaignDefaultSettings).Result;
 '''
