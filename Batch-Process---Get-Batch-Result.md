@@ -1,6 +1,6 @@
 ### Following code shows how to fetch batch result for batch process. 
 
-#### Note: before you run this code make sure you have run the batch process once. 
+#### Note: Before you run this code make sure you have run the batch process once. 
 
 ```c#
 #region Get Batch Result for By ID
