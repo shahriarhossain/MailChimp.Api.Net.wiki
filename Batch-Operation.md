@@ -36,5 +36,7 @@
             }
 
             MailChimpBatch goBatch = new MailChimpBatch();
-            var result = goBatch.PostBatchOperationAsync(batchObj).Result;
+
+            var batchResult = goBatch.PostBatchOperationAsync(batchObj).Result;
+            Thread.Sleep(9000);
 '''
