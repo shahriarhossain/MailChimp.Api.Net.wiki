@@ -20,4 +20,4 @@
                 var sendStatus = campaign.SendCampaignAsync("Your-Campaign-Id").Result;
             }
             #endregion sendsEmailToCampaign
-'''
+```
